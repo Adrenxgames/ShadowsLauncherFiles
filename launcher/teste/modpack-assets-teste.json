@@ -1828,10 +1828,10 @@
     },
     "mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar": {
         "nomeNoRelease": "mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar",
         "tamanho": 572870,
         "md5": "e7262c5ffe9d64ddd42052db09bc86ad",
-        "release": "modpack"
+        "release": "modpack-teste"
     },
     "meb_cataclysm-21.17-neoforge-1.21.1.jar": {
         "nomeNoRelease": "meb_cataclysm-21.17-neoforge-1.21.1.jar",
@@ -1947,10 +1947,10 @@
     },
     "p1nero_ec-21.17-neoforge-1.21.1.jar": {
         "nomeNoRelease": "p1nero_ec-21.17-neoforge-1.21.1.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/p1nero_ec-21.17-neoforge-1.21.1.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/p1nero_ec-21.17-neoforge-1.21.1.jar",
         "tamanho": 16102973,
         "md5": "99a697394043722ff8c53cc388548de0",
-        "release": "modpack"
+        "release": "modpack-teste"
     },
     "packforge-neoforge-1.3.4-beta.2-mc1.21.1.jar": {
         "nomeNoRelease": "packforge-neoforge-1.3.4-beta.2-mc1.21.1.jar",
@@ -2367,10 +2367,10 @@
     },
     "xenthor_protect-2.0-obf.jar": {
         "nomeNoRelease": "xenthor_protect-2.0-obf.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_protect-2.0-obf.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xenthor_protect-2.0-obf.jar",
         "tamanho": 63886,
         "md5": "3d808cca628ef120df37814fd66ac674",
-        "release": "modpack"
+        "release": "modpack-teste"
     },
     "xenthorcontrol-3.4.0-1.21.1-obf.jar": {
         "nomeNoRelease": "xenthorcontrol-3.4.0-1.21.1-obf.jar",

@@ -2392,6 +2392,16 @@
                     }
                 },
                 {
+                    "id": "shadows.mods:epic-fight-dawn-day-21.17.1.2.1-mc1.21.1-neoforge:1.0.0",
+                    "name": "epic-fight-dawn-day-21.17.1.2.1-mc1.21.1-neoforge",
+                    "type": "ForgeMod",
+                    "artifact": {
+                        "size": 31594443,
+                        "MD5": "d9b77d9df17f0e84aae6138ea5168592",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/epic-fight-dawn-day-21.17.1.2.1-mc1.21.1-neoforge.jar"
+                    }
+                },
+                {
                     "id": "shadows.mods:epic_fight_avalon-21.17.6.4-neoforge:1.21.1",
                     "name": "epic_fight_avalon-21.17.6.4-neoforge-1.21.1",
                     "type": "ForgeMod",
@@ -3182,16 +3192,6 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:mcw-trapdoors-1.1.5-mc1.21.1neoforge:1.0.0",
-                    "name": "mcw-trapdoors-1.1.5-mc1.21.1neoforge",
-                    "type": "ForgeMod",
-                    "artifact": {
-                        "size": 572870,
-                        "MD5": "e7262c5ffe9d64ddd42052db09bc86ad",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar"
-                    }
-                },
-                {
                     "id": "shadows.mods:meb_cataclysm-21.17-neoforge:1.21.1",
                     "name": "meb_cataclysm-21.17-neoforge-1.21.1",
                     "type": "ForgeMod",
@@ -3356,8 +3356,8 @@
                     "name": "p1nero_ec-21.17-neoforge-1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 16102973,
-                        "MD5": "99a697394043722ff8c53cc388548de0",
+                        "size": 16143796,
+                        "MD5": "07a3d097c296f4d1f326e8649bcc256e",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/p1nero_ec-21.17-neoforge-1.21.1.jar"
                     }
                 },
@@ -3982,23 +3982,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:xcombat-2.4.8-neoforge-1.21.1-obf:1.0.0",
-                    "name": "xcombat-2.4.8-neoforge-1.21.1-obf",
+                    "id": "shadows.mods:xcombat-2.5.0-neoforge-1.21.1-obf:1.0.0",
+                    "name": "xcombat-2.5.0-neoforge-1.21.1-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 2671839,
-                        "MD5": "502f98f75d446ae798dbf04a0ba8e2f9",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xcombat-2.4.8-neoforge-1.21.1-obf.jar"
+                        "size": 2719375,
+                        "MD5": "a8aa26532b22358c684e49a57866e5c7",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xcombat-2.5.0-neoforge-1.21.1-obf.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:xenthor_otimizacao:1.8.0",
-                    "name": "xenthor_otimizacao-1.8.0",
+                    "id": "shadows.mods:xenthor_otimizacao:2.0.0",
+                    "name": "xenthor_otimizacao-2.0.0",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1660847,
-                        "MD5": "7dc3b3d4591a95bc0f35f8ecdc306a40",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_otimizacao-1.8.0.jar"
+                        "size": 2282932,
+                        "MD5": "1880060c124eddb72657da12ad3c89e9",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_otimizacao-2.0.0.jar"
                     }
                 },
                 {
@@ -4006,19 +4006,19 @@
                     "name": "xenthor_protect-2.0-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 63886,
-                        "MD5": "3d808cca628ef120df37814fd66ac674",
+                        "size": 64009,
+                        "MD5": "c2981d560b7d840933364818a73cae67",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_protect-2.0-obf.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:xenthor_tweaks-1.73.0-obf:1.0.0",
-                    "name": "xenthor_tweaks-1.73.0-obf",
+                    "id": "shadows.mods:xenthor_tweaks-1.81.0-obf:1.0.0",
+                    "name": "xenthor_tweaks-1.81.0-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1145025,
-                        "MD5": "6afbb658a44feb609c9e5e01e72eba9a",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.73.0-obf.jar"
+                        "size": 3093078,
+                        "MD5": "82e78c24c819dccc788a578e86009669",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.81.0-obf.jar"
                     }
                 },
                 {
@@ -4026,8 +4026,8 @@
                     "name": "xenthor_xr-1.0.0-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 45653867,
-                        "MD5": "6788f811b1a18e020e6a50a3048feda0",
+                        "size": 45823299,
+                        "MD5": "803b44f493edbbee462b1b5a00244be2",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_xr-1.0.0-obf.jar"
                     }
                 },
@@ -4056,8 +4056,8 @@
                     "name": "xenthormod-1.21.1-3.4-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 21056752,
-                        "MD5": "c3799aeb220e017e8583f8648603306f",
+                        "size": 21722212,
+                        "MD5": "aebd46efc168fb26f542ee79c4e9ec09",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthormod-1.21.1-3.4-obf.jar"
                     }
                 },
@@ -4340,8 +4340,8 @@
                     "name": "config.zip",
                     "type": "File",
                     "artifact": {
-                        "size": 1168676,
-                        "MD5": "2eeec6d2cf2a46865188cf2b2abce925",
+                        "size": 1173620,
+                        "MD5": "022d9d2a9258798e86219a0b1eb9b634",
                         "path": ".pacotes/config.zip",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/config.zip"
                     }
