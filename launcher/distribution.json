@@ -2242,13 +2242,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:efiscompat:3.1.0",
-                    "name": "efiscompat-3.1.0",
+                    "id": "shadows.mods:efiscompat:3.1.1",
+                    "name": "efiscompat-3.1.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 310011,
-                        "MD5": "30dddbe2361aa27682099d9d89087ac0",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/efiscompat-3.1.0.jar"
+                        "size": 314044,
+                        "MD5": "d13b1d70e8c75ddfb34abae306a13f86",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/efiscompat-3.1.1.jar"
                     }
                 },
                 {
@@ -4056,8 +4056,8 @@
                     "name": "xenthormod-1.21.1-3.4-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 23512755,
-                        "MD5": "c9dbb0f2568287002e6b575c81dfef15",
+                        "size": 23602458,
+                        "MD5": "cb001fcff917dd4d654466627a9039aa",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthormod-1.21.1-3.4-obf.jar"
                     }
                 },
@@ -4340,8 +4340,8 @@
                     "name": "config.zip",
                     "type": "File",
                     "artifact": {
-                        "size": 1216143,
-                        "MD5": "22372ec61565bb93c35651e54a835647",
+                        "size": 1216322,
+                        "MD5": "bfa0a6d5bb463848ff92b5c165985688",
                         "path": ".pacotes/config.zip",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/config.zip"
                     }

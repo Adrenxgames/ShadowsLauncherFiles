@@ -1013,11 +1013,11 @@
         "tamanho": 775519,
         "md5": "ae15c0891c5985d25d8830290d2ef0a2"
     },
-    "efiscompat-3.1.0.jar": {
-        "nomeNoRelease": "efiscompat-3.1.0.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/efiscompat-3.1.0.jar",
-        "tamanho": 310011,
-        "md5": "30dddbe2361aa27682099d9d89087ac0"
+    "efiscompat-3.1.1.jar": {
+        "nomeNoRelease": "efiscompat-3.1.1.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/efiscompat-3.1.1.jar",
+        "tamanho": 314044,
+        "md5": "d13b1d70e8c75ddfb34abae306a13f86"
     },
     "efn_enhance-1.1.5-neoforge-1.21.1.jar": {
         "nomeNoRelease": "efn_enhance-1.1.5-neoforge-1.21.1.jar",
@@ -2102,8 +2102,8 @@
     "xenthormod-1.21.1-3.4-obf.jar": {
         "nomeNoRelease": "xenthormod-1.21.1-3.4-obf.jar",
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthormod-1.21.1-3.4-obf.jar",
-        "tamanho": 23512755,
-        "md5": "c9dbb0f2568287002e6b575c81dfef15"
+        "tamanho": 23602458,
+        "md5": "cb001fcff917dd4d654466627a9039aa"
     },
     "xenthorphone-0.10.6-obf.jar": {
         "nomeNoRelease": "xenthorphone-0.10.6-obf.jar",
@@ -2258,8 +2258,8 @@
     "config.zip": {
         "nomeNoRelease": "config.zip",
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/config.zip",
-        "tamanho": 1216143,
-        "md5": "22372ec61565bb93c35651e54a835647"
+        "tamanho": 1216322,
+        "md5": "bfa0a6d5bb463848ff92b5c165985688"
     },
     "opcoes.zip": {
         "nomeNoRelease": "opcoes.zip",
