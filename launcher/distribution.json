@@ -4012,13 +4012,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:xenthor_tweaks-1.92.0-obf:1.0.0",
-                    "name": "xenthor_tweaks-1.92.0-obf",
+                    "id": "shadows.mods:xenthor_tweaks-1.94.0-obf:1.0.0",
+                    "name": "xenthor_tweaks-1.94.0-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 3180076,
-                        "MD5": "1fdea6b3aadf541ad0c7af0434171c0f",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.92.0-obf.jar"
+                        "size": 3217899,
+                        "MD5": "6245d7e134afb455e89eb9bb8818b7fb",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.94.0-obf.jar"
                     }
                 },
                 {
