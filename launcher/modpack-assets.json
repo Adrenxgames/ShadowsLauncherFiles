@@ -2075,17 +2075,17 @@
         "tamanho": 64150,
         "md5": "4ff3adcc6ec82f256b56456cb79d8744"
     },
-    "xenthor_tweaks-1.90.0-obf.jar": {
-        "nomeNoRelease": "xenthor_tweaks-1.90.0-obf.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.90.0-obf.jar",
-        "tamanho": 3168133,
-        "md5": "ba57c52cf74e5db508ab4d5d2b3b0f1d"
+    "xenthor_tweaks-1.92.0-obf.jar": {
+        "nomeNoRelease": "xenthor_tweaks-1.92.0-obf.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.92.0-obf.jar",
+        "tamanho": 3180076,
+        "md5": "1fdea6b3aadf541ad0c7af0434171c0f"
     },
     "xenthor_xr-1.0.0-obf.jar": {
         "nomeNoRelease": "xenthor_xr-1.0.0-obf.jar",
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_xr-1.0.0-obf.jar",
-        "tamanho": 48271526,
-        "md5": "b0faa5f488b7163fe3b05dea7045a44a"
+        "tamanho": 48332036,
+        "md5": "4028d4042a3567aa50cd831c26fe7e30"
     },
     "xenthorcontrol-3.4.0-1.21.1-obf.jar": {
         "nomeNoRelease": "xenthorcontrol-3.4.0-1.21.1-obf.jar",
@@ -2102,8 +2102,8 @@
     "xenthormod-1.21.1-3.4-obf.jar": {
         "nomeNoRelease": "xenthormod-1.21.1-3.4-obf.jar",
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthormod-1.21.1-3.4-obf.jar",
-        "tamanho": 26405810,
-        "md5": "56cd26669e36601793812703dd556bd5"
+        "tamanho": 33161792,
+        "md5": "2b3a49b4e38cbf7d8e01d94af5b51a35"
     },
     "xenthorphone-0.10.6-obf.jar": {
         "nomeNoRelease": "xenthorphone-0.10.6-obf.jar",
