@@ -2318,10 +2318,10 @@
     },
     "watermedia_youtube_plugin-2.1.2.jar": {
         "nomeNoRelease": "watermedia_youtube_plugin-2.1.2.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/watermedia_youtube_plugin-2.1.2.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/watermedia_youtube_plugin-2.1.2.jar",
         "tamanho": 3830072,
         "md5": "5b0ed7502f1d3c0553e6d536d5a74d4a",
-        "release": "modpack"
+        "release": "modpack-teste"
     },
     "watervision-NF-mc1.21.1-v0.1.0-alpha.jar": {
         "nomeNoRelease": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",

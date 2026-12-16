@@ -3912,13 +3912,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:watermedia_youtube_plugin:2.1.2",
-                    "name": "watermedia_youtube_plugin-2.1.2",
+                    "id": "shadows.mods:watermedia_youtube_plugin-2.1.2-xenthor2:1.0.0",
+                    "name": "watermedia_youtube_plugin-2.1.2-xenthor2",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 3830072,
-                        "MD5": "5b0ed7502f1d3c0553e6d536d5a74d4a",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/watermedia_youtube_plugin-2.1.2.jar"
+                        "size": 3879812,
+                        "MD5": "e15eb7310ccb17a6286ad16f172bd5e3",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/watermedia_youtube_plugin-2.1.2-xenthor2.jar"
                     }
                 },
                 {
