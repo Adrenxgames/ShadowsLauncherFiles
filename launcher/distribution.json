@@ -4056,19 +4056,19 @@
                     "name": "xenthormod-1.21.1-3.4-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 33161792,
-                        "MD5": "2b3a49b4e38cbf7d8e01d94af5b51a35",
+                        "size": 33210813,
+                        "MD5": "7653a83f35d175afaf09e1d56a9b9771",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthormod-1.21.1-3.4-obf.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:xenthorphone-0.10.6-obf:1.0.0",
-                    "name": "xenthorphone-0.10.6-obf",
+                    "id": "shadows.mods:xenthorphone-0.11.1-obf:1.0.0",
+                    "name": "xenthorphone-0.11.1-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 17077159,
-                        "MD5": "a12c0780e112d3ff4d2557f58e8ad1f0",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorphone-0.10.6-obf.jar"
+                        "size": 17144780,
+                        "MD5": "674644ff1228c7b344b00c8d837a287c",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorphone-0.11.1-obf.jar"
                     }
                 },
                 {
