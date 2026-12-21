@@ -632,43 +632,43 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:Controlling-neoforge-1.21.1:19.0.5",
-                    "name": "Controlling-neoforge-1.21.1-19.0.5",
+                    "id": "shadows.mods:Controlling-neoforge-1.21.1:19.0.7",
+                    "name": "Controlling-neoforge-1.21.1-19.0.7",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 77555,
-                        "MD5": "7141c2d0bb774dc6e4481be32b685179",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Controlling-neoforge-1.21.1-19.0.5.jar"
+                        "size": 77540,
+                        "MD5": "fa0663b3f137ff7e29eb77298fff3086",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Controlling-neoforge-1.21.1-19.0.7.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:Corgilib-NeoForge-1.21.1:5.0.0.9",
-                    "name": "Corgilib-NeoForge-1.21.1-5.0.0.9",
+                    "id": "shadows.mods:Corgilib-NeoForge-1.21.1:5.0.0.10",
+                    "name": "Corgilib-NeoForge-1.21.1-5.0.0.10",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 309763,
-                        "MD5": "c03b02005b735e2221438a5346d8c77f",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Corgilib-NeoForge-1.21.1-5.0.0.9.jar"
+                        "size": 309788,
+                        "MD5": "02d1159db305c7d11d98031093331441",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Corgilib-NeoForge-1.21.1-5.0.0.10.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:CreateDragonsPlus:1.11.2b",
-                    "name": "CreateDragonsPlus-1.11.2b",
+                    "id": "shadows.mods:CreateDragonsPlus:1.11.9",
+                    "name": "CreateDragonsPlus-1.11.9",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1006723,
-                        "MD5": "95d1e63668c74dc9831c3fb880c43581",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/CreateDragonsPlus-1.11.2b.jar"
+                        "size": 1085674,
+                        "MD5": "bdb66a5991de6c6ee792e14bdaeda02a",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/CreateDragonsPlus-1.11.9.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:CreativeCore_NEOFORGE_v2.13.46_mc1.21.1:1.0.0",
-                    "name": "CreativeCore_NEOFORGE_v2.13.46_mc1.21.1",
+                    "id": "shadows.mods:CreativeCore_NEOFORGE_v2.13.59_mc1.21.1:1.0.0",
+                    "name": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1235813,
-                        "MD5": "aa2c9bc2c8e11f1bf4faee9fd7b99a82",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/CreativeCore_NEOFORGE_v2.13.46_mc1.21.1.jar"
+                        "size": 1245678,
+                        "MD5": "aeb606576ced492f8316231199bda221",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
                     }
                 },
                 {
@@ -812,13 +812,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:FramedBlocks:10.6.2",
-                    "name": "FramedBlocks-10.6.2",
+                    "id": "shadows.mods:FramedBlocks:10.6.3",
+                    "name": "FramedBlocks-10.6.3",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 4305605,
-                        "MD5": "8f197397bee817bbb5ed2e1fd89fc7f5",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/FramedBlocks-10.6.2.jar"
+                        "size": 4306766,
+                        "MD5": "3a9938524e1a3f38ed34171354fcb2a5",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/FramedBlocks-10.6.3.jar"
                     }
                 },
                 {
@@ -842,13 +842,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:ImmediatelyFast-NeoForge:1.6.13+1.21.1",
-                    "name": "ImmediatelyFast-NeoForge-1.6.13+1.21.1",
+                    "id": "shadows.mods:ImmediatelyFast-NeoForge:1.6.15+1.21.1",
+                    "name": "ImmediatelyFast-NeoForge-1.6.15+1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 362740,
-                        "MD5": "c00a4e7f37026af024016a238aed5d10",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/ImmediatelyFast-NeoForge-1.6.13%2B1.21.1.jar"
+                        "size": 368896,
+                        "MD5": "246e7a78710e73e070118a671b1d2d87",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar"
                     }
                 },
                 {
@@ -862,13 +862,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:JadeAddons-1.21.1-NeoForge:6.1.0",
-                    "name": "JadeAddons-1.21.1-NeoForge-6.1.0",
+                    "id": "shadows.mods:JadeAddons-1.21.1-NeoForge:6.1.2",
+                    "name": "JadeAddons-1.21.1-NeoForge-6.1.2",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 74419,
-                        "MD5": "81f8035bc735c75463add09f923ad372",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/JadeAddons-1.21.1-NeoForge-6.1.0.jar"
+                        "size": 82315,
+                        "MD5": "653b8b57d8bc4a6d826eb33157f29971",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/JadeAddons-1.21.1-NeoForge-6.1.2.jar"
                     }
                 },
                 {
@@ -992,16 +992,6 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:MutantMonsters-v21.1.1-1.21.1-NeoForge:1.0.0",
-                    "name": "MutantMonsters-v21.1.1-1.21.1-NeoForge",
-                    "type": "ForgeMod",
-                    "artifact": {
-                        "size": 1346730,
-                        "MD5": "7c503285a54808a9ae80b2364156bd20",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar"
-                    }
-                },
-                {
                     "id": "shadows.mods:NaturesCompass-1.21.1-3.4.0-neoforge:1.0.0",
                     "name": "NaturesCompass-1.21.1-3.4.0-neoforge",
                     "type": "ForgeMod",
@@ -1042,33 +1032,33 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:OctoLib-NEOFORGE:0.6.2+1.21",
-                    "name": "OctoLib-NEOFORGE-0.6.2+1.21",
+                    "id": "shadows.mods:OctoLib-NEOFORGE:0.6.3.3+1.21",
+                    "name": "OctoLib-NEOFORGE-0.6.3.3+1.21",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 544378,
-                        "MD5": "f730e04600b6cd66ddac685362a9c9f3",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/OctoLib-NEOFORGE-0.6.2%2B1.21.jar"
+                        "size": 546125,
+                        "MD5": "785fda1e201c6e69578f145c4e653c34",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/OctoLib-NEOFORGE-0.6.3.3%2B1.21.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:Oh-The-Biomes-Weve-Gone-NeoForge:2.6.0",
-                    "name": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0",
+                    "id": "shadows.mods:Oh-The-Biomes-Weve-Gone-NeoForge:2.6.4",
+                    "name": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 20484967,
-                        "MD5": "6576211fdac34b5b288850144e1547a7",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar"
+                        "size": 20512921,
+                        "MD5": "44a15959e12aa3a105387372ed534694",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:Oh-The-Trees-Youll-Grow-neoforge-1.21.1:5.3.2",
-                    "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2",
+                    "id": "shadows.mods:Oh-The-Trees-Youll-Grow-neoforge-1.21.1:5.3.6",
+                    "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 167431,
-                        "MD5": "d74ee8913f910eda8b20c83bf61f63b6",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar"
+                        "size": 176815,
+                        "MD5": "e0d74513397be1eb71c331de2421115a",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar"
                     }
                 },
                 {
@@ -1122,13 +1112,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1:1.0.0",
-                    "name": "PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1",
+                    "id": "shadows.mods:PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1:1.0.0",
+                    "name": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 5307768,
-                        "MD5": "b7266c7b146d978d8bbefbd9126c59c4",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar"
+                        "size": 5307904,
+                        "MD5": "b3499cb4f304394c2d3bc2da32199399",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar"
                     }
                 },
                 {
@@ -1139,16 +1129,6 @@
                         "size": 66170607,
                         "MD5": "b2b52784f5c3c76284e988552d9df564",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/Psychadelic-Chemistry_1.21.1-2.2.5-optimized_neoforge.jar"
-                    }
-                },
-                {
-                    "id": "shadows.mods:PuzzlesLib-v21.1.52-1.21.1-NeoForge:1.0.0",
-                    "name": "PuzzlesLib-v21.1.52-1.21.1-NeoForge",
-                    "type": "ForgeMod",
-                    "artifact": {
-                        "size": 1425176,
-                        "MD5": "4ee80ed6cebef297e3c5a82cf7db559f",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar"
                     }
                 },
                 {
@@ -1282,13 +1262,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:YungsApi-1.21.1-NeoForge:5.1.6",
-                    "name": "YungsApi-1.21.1-NeoForge-5.1.6",
+                    "id": "shadows.mods:YungsApi-1.21.1-NeoForge:5.1.9",
+                    "name": "YungsApi-1.21.1-NeoForge-5.1.9",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 388678,
-                        "MD5": "4a27558e0a2fd72512b051525c9abeaf",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/YungsApi-1.21.1-NeoForge-5.1.6.jar"
+                        "size": 413763,
+                        "MD5": "efb56fb5799379b2b7ec9c7694e2ad62",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/YungsApi-1.21.1-NeoForge-5.1.9.jar"
                     }
                 },
                 {
@@ -1372,13 +1352,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:accents-neoforge-1.21.1:2.0.2",
-                    "name": "accents-neoforge-1.21.1-2.0.2",
+                    "id": "shadows.mods:accents-neoforge-1.21.1:2.0.3",
+                    "name": "accents-neoforge-1.21.1-2.0.3",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 670149,
-                        "MD5": "dc1dd1e6e9fbced51592b46bcdb759da",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/accents-neoforge-1.21.1-2.0.2.jar"
+                        "size": 671144,
+                        "MD5": "469099babc3887e1c316aea4868652e1",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/accents-neoforge-1.21.1-2.0.3.jar"
                     }
                 },
                 {
@@ -1432,13 +1412,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:alltheleaks-1.1.10+1.21.1-neoforge:1.0.0",
-                    "name": "alltheleaks-1.1.10+1.21.1-neoforge",
+                    "id": "shadows.mods:alltheleaks-1.1.16-1.21.1-neoforge:1.0.0",
+                    "name": "alltheleaks-1.1.16-1.21.1-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 538832,
-                        "MD5": "093d03e1036e984dd9f977ea63728e93",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/alltheleaks-1.1.10%2B1.21.1-neoforge.jar"
+                        "size": 573753,
+                        "MD5": "cca11f0a0cdf1bc25f92148a39b8d4db",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/alltheleaks-1.1.16-1.21.1-neoforge.jar"
                     }
                 },
                 {
@@ -1492,6 +1472,16 @@
                     }
                 },
                 {
+                    "id": "shadows.mods:aquamirae-neoforge-1.21.1:7.2.13",
+                    "name": "aquamirae-neoforge-1.21.1-7.2.13",
+                    "type": "ForgeMod",
+                    "artifact": {
+                        "size": 26105694,
+                        "MD5": "b1adb5cf0ed8d0ce518dd97744b70655",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/aquamirae-neoforge-1.21.1-7.2.13.jar"
+                    }
+                },
+                {
                     "id": "shadows.mods:arcaneessenceblock-1.0.1-neoforge:1.21.1",
                     "name": "arcaneessenceblock-1.0.1-neoforge-1.21.1",
                     "type": "ForgeMod",
@@ -1502,13 +1492,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:architectury-13.0.11-neoforge:1.0.0",
-                    "name": "architectury-13.0.11-neoforge",
+                    "id": "shadows.mods:architectury-13.0.12-neoforge:1.0.0",
+                    "name": "architectury-13.0.12-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 584734,
-                        "MD5": "aefbea361809755c331126bcff6e6d3e",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/architectury-13.0.11-neoforge.jar"
+                        "size": 584731,
+                        "MD5": "856f166b6a964502078ce9d4a5c76013",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/architectury-13.0.12-neoforge.jar"
                     }
                 },
                 {
@@ -1582,13 +1572,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:balm-neoforge-1.21.1:21.0.63",
-                    "name": "balm-neoforge-1.21.1-21.0.63",
+                    "id": "shadows.mods:balm-neoforge-1.21.1:21.0.68",
+                    "name": "balm-neoforge-1.21.1-21.0.68",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 782380,
-                        "MD5": "dc3cfe59a6b263a39c5234d69e227900",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/balm-neoforge-1.21.1-21.0.63.jar"
+                        "size": 786009,
+                        "MD5": "19bbfcd94fb876e0f90f49861b718b14",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/balm-neoforge-1.21.1-21.0.68.jar"
                     }
                 },
                 {
@@ -1832,13 +1822,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:cloth-config-15.0.140-neoforge:1.0.0",
-                    "name": "cloth-config-15.0.140-neoforge",
+                    "id": "shadows.mods:cloth-config-15.0.166-neoforge:1.0.0",
+                    "name": "cloth-config-15.0.166-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1163890,
-                        "MD5": "4c3757160403fcccb8ad468c2ea22862",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/cloth-config-15.0.140-neoforge.jar"
+                        "size": 1164704,
+                        "MD5": "14b95acdb8f309e2862e060633c8cd07",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/cloth-config-15.0.166-neoforge.jar"
                     }
                 },
                 {
@@ -1892,23 +1882,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:copycats-3.0.4+mc.1.21.1-neoforge:1.0.0",
-                    "name": "copycats-3.0.4+mc.1.21.1-neoforge",
+                    "id": "shadows.mods:copycats-3.0.11+mc.1.21.1-neoforge:1.0.0",
+                    "name": "copycats-3.0.11+mc.1.21.1-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1791747,
-                        "MD5": "c9f1a4b031cdfab8ebfc06d81e891c43",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/copycats-3.0.4%2Bmc.1.21.1-neoforge.jar"
+                        "size": 1805121,
+                        "MD5": "35e5817518c4c1e57ff5e7b3e7b43ad4",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:corpse-neoforge-1.21.1:1.1.13",
-                    "name": "corpse-neoforge-1.21.1-1.1.13",
+                    "id": "shadows.mods:corpse-neoforge-1.21.1:1.1.22",
+                    "name": "corpse-neoforge-1.21.1-1.1.22",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 253695,
-                        "MD5": "1d3f40f9cf85f1e3a330201ea2e85c2c",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/corpse-neoforge-1.21.1-1.1.13.jar"
+                        "size": 256780,
+                        "MD5": "3bbfb7c417b71dd43b78a2cde458c00f",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/corpse-neoforge-1.21.1-1.1.22.jar"
                     }
                 },
                 {
@@ -1942,13 +1932,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:craftingtweaks-neoforge-1.21.1:21.1.10",
-                    "name": "craftingtweaks-neoforge-1.21.1-21.1.10",
+                    "id": "shadows.mods:craftingtweaks-neoforge-1.21.1:21.1.11",
+                    "name": "craftingtweaks-neoforge-1.21.1-21.1.11",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 256064,
-                        "MD5": "3eeb19061bc1584f08769e3abdd770fc",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/craftingtweaks-neoforge-1.21.1-21.1.10.jar"
+                        "size": 256086,
+                        "MD5": "35ac6f92498c274935a97498ab221947",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/craftingtweaks-neoforge-1.21.1-21.1.11.jar"
                     }
                 },
                 {
@@ -1972,13 +1962,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:create-central-kitchen:2.5.0",
-                    "name": "create-central-kitchen-2.5.0",
+                    "id": "shadows.mods:create-central-kitchen:2.6.2b",
+                    "name": "create-central-kitchen-2.6.2b",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 375492,
-                        "MD5": "66c68bcf22380798fb2f028ab2cc46ec",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/create-central-kitchen-2.5.0.jar"
+                        "size": 511818,
+                        "MD5": "af5bfae7466818d91e7c6644d03dfd4d",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/create-central-kitchen-2.6.2b.jar"
                     }
                 },
                 {
@@ -2022,13 +2012,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:create_connected-1.3.2-mc1.21.1:1.0.0",
-                    "name": "create_connected-1.3.2-mc1.21.1",
+                    "id": "shadows.mods:create_connected-1.3.4-mc1.21.1:1.0.0",
+                    "name": "create_connected-1.3.4-mc1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 6779410,
-                        "MD5": "5ec87500b99fc02cc83f74d995d00044",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/create_connected-1.3.2-mc1.21.1.jar"
+                        "size": 6806594,
+                        "MD5": "cc79fe1d48ba5730373ccd689adccf3e",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/create_connected-1.3.4-mc1.21.1.jar"
                     }
                 },
                 {
@@ -2042,13 +2032,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:createdieselgenerators-1.21.1:1.3.15",
-                    "name": "createdieselgenerators-1.21.1-1.3.15",
+                    "id": "shadows.mods:createdieselgenerators-1.21.1:1.3.16",
+                    "name": "createdieselgenerators-1.21.1-1.3.16",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 3154746,
-                        "MD5": "6608b13819952971bf0ebff17d8ea472",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/createdieselgenerators-1.21.1-1.3.15.jar"
+                        "size": 3155795,
+                        "MD5": "226ce12cc4626f5f4942a3da5395cf02",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/createdieselgenerators-1.21.1-1.3.16.jar"
                     }
                 },
                 {
@@ -2072,23 +2062,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:crystal_chronicles-0.1.3-alpha:1.0.0",
-                    "name": "crystal_chronicles-0.1.3-alpha",
+                    "id": "shadows.mods:cupboard-1.21.1:4.4",
+                    "name": "cupboard-1.21.1-4.4",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 2192223,
-                        "MD5": "2c5e0fba26b916a5b6d78d23a78607a6",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/crystal_chronicles-0.1.3-alpha.jar"
-                    }
-                },
-                {
-                    "id": "shadows.mods:cupboard-1.21.1:3.9",
-                    "name": "cupboard-1.21.1-3.9",
-                    "type": "ForgeMod",
-                    "artifact": {
-                        "size": 28829,
-                        "MD5": "6edcf9b5d6e6c44cbfbcdc69cf8c98d3",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/cupboard-1.21.1-3.9.jar"
+                        "size": 30530,
+                        "MD5": "4749132d9f77873a4b1804bc2fd16d7d",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/cupboard-1.21.1-4.4.jar"
                     }
                 },
                 {
@@ -2112,13 +2092,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:dawnoftimebuilder-neoforge-1.21.1:1.6.6",
-                    "name": "dawnoftimebuilder-neoforge-1.21.1-1.6.6",
+                    "id": "shadows.mods:dawnoftimebuilder-neoforge-1.21.1:1.6.8",
+                    "name": "dawnoftimebuilder-neoforge-1.21.1-1.6.8",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 3083725,
-                        "MD5": "562f0c4b96c8ee97c242caef7567e884",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/dawnoftimebuilder-neoforge-1.21.1-1.6.6.jar"
+                        "size": 3384023,
+                        "MD5": "6ea39309f144780c306545a6d79b9f79",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/dawnoftimebuilder-neoforge-1.21.1-1.6.8.jar"
                     }
                 },
                 {
@@ -2159,16 +2139,6 @@
                         "size": 283238,
                         "MD5": "ee31f1cbf8766e24b72385d2769c3c64",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/dodge_parry_reward-1.21.1-1.0.0.jar"
-                    }
-                },
-                {
-                    "id": "shadows.mods:dualaxes:21.1.3",
-                    "name": "dualaxes-21.1.3",
-                    "type": "ForgeMod",
-                    "artifact": {
-                        "size": 583624,
-                        "MD5": "bf4e83628f7a2d45d10b146e799fee11",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/dualaxes-21.1.3.jar"
                     }
                 },
                 {
@@ -2312,13 +2282,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:enchdesc-neoforge-1.21.1:21.1.10",
-                    "name": "enchdesc-neoforge-1.21.1-21.1.10",
+                    "id": "shadows.mods:enchdesc-neoforge-1.21.1:21.1.11",
+                    "name": "enchdesc-neoforge-1.21.1-21.1.11",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 82629,
-                        "MD5": "40e73c52fe6d63eafe099e3bb042ad8d",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/enchdesc-neoforge-1.21.1-21.1.10.jar"
+                        "size": 82648,
+                        "MD5": "0314f02f2f7ec9af0b589b66388d0d91",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/enchdesc-neoforge-1.21.1-21.1.11.jar"
                     }
                 },
                 {
@@ -2342,33 +2312,33 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:entity_model_features-3.2.4-1.21-neoforge:1.0.0",
-                    "name": "entity_model_features-3.2.4-1.21-neoforge",
+                    "id": "shadows.mods:entity_model_features-3.3.17-1.21-neoforge:1.0.0",
+                    "name": "entity_model_features-3.3.17-1.21-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 567827,
-                        "MD5": "b7f1c8a4f16281fa69b9e09e8154544b",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/entity_model_features-3.2.4-1.21-neoforge.jar"
+                        "size": 678933,
+                        "MD5": "57d34abadd75bba7788eb09ad1b5bc31",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/entity_model_features-3.3.17-1.21-neoforge.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:entity_texture_features_1.21-neoforge:7.1",
-                    "name": "entity_texture_features_1.21-neoforge-7.1",
+                    "id": "shadows.mods:entity_texture_features-7.2.11-1.21-neoforge:1.0.0",
+                    "name": "entity_texture_features-7.2.11-1.21-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 752334,
-                        "MD5": "07c98cc3e76f514eee3adee43d05dae9",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/entity_texture_features_1.21-neoforge-7.1.jar"
+                        "size": 837144,
+                        "MD5": "568dc03867e9e5af3ee1d94076ded5da",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/entity_texture_features-7.2.11-1.21-neoforge.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:entityculling-neoforge-1.10.5-mc1.21.1:1.0.0",
-                    "name": "entityculling-neoforge-1.10.5-mc1.21.1",
+                    "id": "shadows.mods:entityculling-neoforge-1.12.3-mc1.21.1:1.0.0",
+                    "name": "entityculling-neoforge-1.12.3-mc1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1585287,
-                        "MD5": "efb6e5638cd09578c0aaaa396c9bfa84",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/entityculling-neoforge-1.10.5-mc1.21.1.jar"
+                        "size": 1526850,
+                        "MD5": "823b3b86e43688f8627fa8c090f7a0e5",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/entityculling-neoforge-1.12.3-mc1.21.1.jar"
                     }
                 },
                 {
@@ -2482,13 +2452,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:exposure-neoforge-1.21.1:1.9.18",
-                    "name": "exposure-neoforge-1.21.1-1.9.18",
+                    "id": "shadows.mods:exposure-neoforge-1.21.1:1.9.21",
+                    "name": "exposure-neoforge-1.21.1-1.9.21",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 2192415,
-                        "MD5": "e927ea94d0dc436bd21dd86420eacc40",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/exposure-neoforge-1.21.1-1.9.18.jar"
+                        "size": 2206630,
+                        "MD5": "2cb9cc4c94cf933d49992b41882106fd",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/exposure-neoforge-1.21.1-1.9.21.jar"
                     }
                 },
                 {
@@ -2532,13 +2502,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:fastpaintings-1.21-1.3.0-neoforge:1.0.0",
-                    "name": "fastpaintings-1.21-1.3.0-neoforge",
+                    "id": "shadows.mods:fastpaintings-1.21-1.3.2-neoforge:1.0.0",
+                    "name": "fastpaintings-1.21-1.3.2-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 155810,
-                        "MD5": "1f646cbc26d3e2a46dfc2807f2bedf79",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fastpaintings-1.21-1.3.0-neoforge.jar"
+                        "size": 156590,
+                        "MD5": "eda051de33d00d3364539ba3b2f36e88",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fastpaintings-1.21-1.3.2-neoforge.jar"
                     }
                 },
                 {
@@ -2572,23 +2542,33 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:fetzisasiandeco-neoforge-1.8.2:1.21",
-                    "name": "fetzisasiandeco-neoforge-1.8.2-1.21",
+                    "id": "shadows.mods:fetzisasiandeco-neoforge-1.8.2.2:1.21.1",
+                    "name": "fetzisasiandeco-neoforge-1.8.2.2-1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 19961510,
-                        "MD5": "1e58f6c81bf09678509fd0c0029c30aa",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fetzisasiandeco-neoforge-1.8.2-1.21.jar"
+                        "size": 19967463,
+                        "MD5": "09ebcc3968a433d875ef1649b99cd8cd",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fetzisasiandeco-neoforge-1.8.2.2-1.21.1.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:firesenderexpansion:2.4.1",
-                    "name": "firesenderexpansion-2.4.1",
+                    "id": "shadows.mods:firesenderexpansion:2.5.1",
+                    "name": "firesenderexpansion-2.5.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 2442013,
-                        "MD5": "ae22d804bdef60a9c194a016d6f4600f",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/firesenderexpansion-2.4.1.jar"
+                        "size": 2477428,
+                        "MD5": "a98599e9e01c3a6b49de882252e58a87",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/firesenderexpansion-2.5.1.jar"
+                    }
+                },
+                {
+                    "id": "shadows.mods:fivecelestialpillars-1.29.0-neoforge:1.21.1",
+                    "name": "fivecelestialpillars-1.29.0-neoforge-1.21.1",
+                    "type": "ForgeMod",
+                    "artifact": {
+                        "size": 46582577,
+                        "MD5": "6e8d3f4af65076efbfe8798bf094782e",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fivecelestialpillars-1.29.0-neoforge-1.21.1.jar"
                     }
                 },
                 {
@@ -2612,13 +2592,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:fragmentum-neoforge-1.21.1:2.2.4",
-                    "name": "fragmentum-neoforge-1.21.1-2.2.4",
+                    "id": "shadows.mods:fragmentum-5.6.0+1.21.1-neoforge:1.0.0",
+                    "name": "fragmentum-5.6.0+1.21.1-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1936521,
-                        "MD5": "51d682f632989515e40610659ee172b0",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fragmentum-neoforge-1.21.1-2.2.4.jar"
+                        "size": 8066262,
+                        "MD5": "6bbb1d343d8e2a8acaa7a170d09f9d68",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fragmentum-5.6.0%2B1.21.1-neoforge.jar"
                     }
                 },
                 {
@@ -2662,33 +2642,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:fusion-1.3.9-neoforge-mc1.21.1:1.0.0",
-                    "name": "fusion-1.3.9-neoforge-mc1.21.1",
+                    "id": "shadows.mods:fusion-1.3.18-neoforge-mc1.21.1:1.0.0",
+                    "name": "fusion-1.3.18-neoforge-mc1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 920134,
-                        "MD5": "66f0950126d20cbad0607342fb0698c2",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fusion-1.3.9-neoforge-mc1.21.1.jar"
+                        "size": 950132,
+                        "MD5": "906a6115bd1d9dc791e935949161620b",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fusion-1.3.18-neoforge-mc1.21.1.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:fzzy_config:0.7.6+1.21+neoforge",
-                    "name": "fzzy_config-0.7.6+1.21+neoforge",
+                    "id": "shadows.mods:fzzy_config:0.7.7+fix1+1.21+neoforge",
+                    "name": "fzzy_config-0.7.7+fix1+1.21+neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 2369895,
-                        "MD5": "cd0823556e6d24046bd0f4ba74cd4981",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fzzy_config-0.7.6%2B1.21%2Bneoforge.jar"
-                    }
-                },
-                {
-                    "id": "shadows.mods:gamediscs-0.3.2-neoforge:1.0.0",
-                    "name": "gamediscs-0.3.2-neoforge",
-                    "type": "ForgeMod",
-                    "artifact": {
-                        "size": 238391,
-                        "MD5": "1bb2d0f4ad85b986e422bbf30ff552db",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/gamediscs-0.3.2-neoforge.jar"
+                        "size": 2392720,
+                        "MD5": "f453f946e3fbf1b46809141dba1aaeaf",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
                     }
                 },
                 {
@@ -2719,6 +2689,16 @@
                         "size": 8825,
                         "MD5": "c0259885d0d200894ce449fc95a1b63b",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/getittogetherdrops-neoforge-1.21.5-1.4.jar"
+                    }
+                },
+                {
+                    "id": "shadows.mods:godwand-neoforge:1.10.6",
+                    "name": "godwand-neoforge-1.10.6",
+                    "type": "ForgeMod",
+                    "artifact": {
+                        "size": 14968527,
+                        "MD5": "e2bd7e4d2257d3887fdaadf01efb5eba",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/godwand-neoforge-1.10.6.jar"
                     }
                 },
                 {
@@ -2782,13 +2762,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:heartstone-1.21.1-1.4.1-neoforge:1.0.0",
-                    "name": "heartstone-1.21.1-1.4.1-neoforge",
+                    "id": "shadows.mods:heartstone-1.21.1-1.4.2-neoforge:1.0.0",
+                    "name": "heartstone-1.21.1-1.4.2-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 101164,
-                        "MD5": "dffb12c3415c7637963f04d8de29f479",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/heartstone-1.21.1-1.4.1-neoforge.jar"
+                        "size": 104489,
+                        "MD5": "6a5054c792da7852ce182094e1c626fc",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/heartstone-1.21.1-1.4.2-neoforge.jar"
                     }
                 },
                 {
@@ -2812,23 +2792,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:immersive_melodies-neoforge:0.8.0+1.21.1",
-                    "name": "immersive_melodies-neoforge-0.8.0+1.21.1",
+                    "id": "shadows.mods:immersive_melodies-neoforge:0.8.6+1.21.1",
+                    "name": "immersive_melodies-neoforge-0.8.6+1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 5565133,
-                        "MD5": "d392be5e7b9724eec304712b0af09e15",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/immersive_melodies-neoforge-0.8.0%2B1.21.1.jar"
+                        "size": 5573555,
+                        "MD5": "c21c5442eb12e29829e41a67480654f6",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:immersive_paintings-neoforge-1.21.1:0.7.9",
-                    "name": "immersive_paintings-neoforge-1.21.1-0.7.9",
+                    "id": "shadows.mods:immersive_paintings-neoforge-1.21.1:0.8.2",
+                    "name": "immersive_paintings-neoforge-1.21.1-0.8.2",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 5506376,
-                        "MD5": "ff331216bf0e55f8d9fa683fb6eaab77",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/immersive_paintings-neoforge-1.21.1-0.7.9.jar"
+                        "size": 5562421,
+                        "MD5": "21560377102f8c35978bb8d3d0c89e1d",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
                     }
                 },
                 {
@@ -2872,23 +2852,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:inv_view-4.2.0-neoforge+1.21.1:1.0.0",
-                    "name": "inv_view-4.2.0-neoforge+1.21.1",
+                    "id": "shadows.mods:inv_view-4.2.2-neoforge+1.21.1:1.0.0",
+                    "name": "inv_view-4.2.2-neoforge+1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 50872,
-                        "MD5": "35005a6a3963bb057b5a4736271b4059",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/inv_view-4.2.0-neoforge%2B1.21.1.jar"
+                        "size": 51147,
+                        "MD5": "5f7db3d7aa0223ac2f2fda7c00038101",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/inv_view-4.2.2-neoforge%2B1.21.1.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:inventoryessentials-neoforge-1.21.1:21.1.17",
-                    "name": "inventoryessentials-neoforge-1.21.1-21.1.17",
+                    "id": "shadows.mods:inventoryessentials-neoforge-1.21.1:21.1.20",
+                    "name": "inventoryessentials-neoforge-1.21.1-21.1.20",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 200251,
-                        "MD5": "fc0d837881d75a73796d67ed37e398ec",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/inventoryessentials-neoforge-1.21.1-21.1.17.jar"
+                        "size": 201140,
+                        "MD5": "df3b2eb6610dc02079085c8f0c7de88e",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/inventoryessentials-neoforge-1.21.1-21.1.20.jar"
                     }
                 },
                 {
@@ -2952,23 +2932,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:jmi-neoforge-1.21.1:1.9",
-                    "name": "jmi-neoforge-1.21.1-1.9",
+                    "id": "shadows.mods:jmi-neoforge-1.21.1:1.9.1",
+                    "name": "jmi-neoforge-1.21.1-1.9.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 100241,
-                        "MD5": "eb21831b1d81af97868ee330713adb5e",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/jmi-neoforge-1.21.1-1.9.jar"
+                        "size": 109142,
+                        "MD5": "b75b6819ef49090d2d99eaac18160f5b",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/jmi-neoforge-1.21.1-1.9.1.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:journeymap-neoforge-1.21.1:6.0.8",
-                    "name": "journeymap-neoforge-1.21.1-6.0.8",
+                    "id": "shadows.mods:journeymap-neoforge-1.21.1:6.0.11",
+                    "name": "journeymap-neoforge-1.21.1-6.0.11",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 4303084,
-                        "MD5": "34324289aa44a915f794579951e64e44",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/journeymap-neoforge-1.21.1-6.0.8.jar"
+                        "size": 4343288,
+                        "MD5": "7db971caf74149102a43830ba1e0f337",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/journeymap-neoforge-1.21.1-6.0.11.jar"
                     }
                 },
                 {
@@ -2982,13 +2962,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:kaleidoscopecookery-1.6.0-neoforge+mc1.21.1:1.0.0",
-                    "name": "kaleidoscopecookery-1.6.0-neoforge+mc1.21.1",
+                    "id": "shadows.mods:kaleidoscopecookery-1.7.0-neoforge+mc1.21.1:1.0.0",
+                    "name": "kaleidoscopecookery-1.7.0-neoforge+mc1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 3496661,
-                        "MD5": "a01c3d2872f12f8a4b020bfd66affac3",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/kaleidoscopecookery-1.6.0-neoforge%2Bmc1.21.1.jar"
+                        "size": 3696498,
+                        "MD5": "de635ac7c982d7c44418cf439a7efa31",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar"
                     }
                 },
                 {
@@ -3032,23 +3012,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:kubejs-neoforge-2101.7.2-build.377:1.0.0",
-                    "name": "kubejs-neoforge-2101.7.2-build.377",
+                    "id": "shadows.mods:kubejs-neoforge-2101.7.2-build.381:1.0.0",
+                    "name": "kubejs-neoforge-2101.7.2-build.381",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 2294111,
-                        "MD5": "95e68543f4be46edc6d2cac8a9a4cfd3",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/kubejs-neoforge-2101.7.2-build.377.jar"
+                        "size": 2295092,
+                        "MD5": "05d34249894cbefd88b9a3e0224e9d01",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/kubejs-neoforge-2101.7.2-build.381.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:legendary_monsters-2.2.3 MC 1.21.1:1.0.0",
-                    "name": "legendary_monsters-2.2.3 MC 1.21.1",
+                    "id": "shadows.mods:legendary_monsters-2.2.4 MC 1.21.1:1.0.0",
+                    "name": "legendary_monsters-2.2.4 MC 1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 44748618,
-                        "MD5": "81d9d09b11e0c46b1f8e97bc206e3fca",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/legendary_monsters-2.2.3.MC.1.21.1.jar"
+                        "size": 44757511,
+                        "MD5": "6b73d9c86115bd10bee0cecb345e95cc",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/legendary_monsters-2.2.4.MC.1.21.1.jar"
                     }
                 },
                 {
@@ -3112,23 +3092,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:lootintegrations-1.21.1:4.7",
-                    "name": "lootintegrations-1.21.1-4.7",
+                    "id": "shadows.mods:lootintegrations-1.21.1:4.9",
+                    "name": "lootintegrations-1.21.1-4.9",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 36966,
-                        "MD5": "de033387fe1955841bea50360aec0315",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/lootintegrations-1.21.1-4.7.jar"
+                        "size": 38186,
+                        "MD5": "8a9cee3bce5a430af294fd187bd3c106",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/lootintegrations-1.21.1-4.9.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:lootr-neoforge-1.21.1:1.11.37.122",
-                    "name": "lootr-neoforge-1.21.1-1.11.37.122",
+                    "id": "shadows.mods:lootr-neoforge-1.21.1:1.11.38.128",
+                    "name": "lootr-neoforge-1.21.1-1.11.38.128",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 992330,
-                        "MD5": "76b4910df228cf0253357bee0d0792a4",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/lootr-neoforge-1.21.1-1.11.37.122.jar"
+                        "size": 1177461,
+                        "MD5": "e4bd03a03c310e68e58e0e035e74ba5d",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/lootr-neoforge-1.21.1-1.11.38.128.jar"
                     }
                 },
                 {
@@ -3202,13 +3182,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:meed-1.21.1:8.0.2",
-                    "name": "meed-1.21.1-8.0.2",
+                    "id": "shadows.mods:meed-1.21.1:8.1.0",
+                    "name": "meed-1.21.1-8.1.0",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 96482,
-                        "MD5": "655f6303beecf9a343672bfcbfe58f2f",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/meed-1.21.1-8.0.2.jar"
+                        "size": 122753,
+                        "MD5": "99f5cb4e54bf9b0ad5724a1ec0214e93",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/meed-1.21.1-8.1.0.jar"
                     }
                 },
                 {
@@ -3242,13 +3222,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:modernfix-neoforge:5.27.24+mc1.21.1",
-                    "name": "modernfix-neoforge-5.27.24+mc1.21.1",
+                    "id": "shadows.mods:modernfix-neoforge:5.28.0+mc1.21.1",
+                    "name": "modernfix-neoforge-5.28.0+mc1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 604333,
-                        "MD5": "fc329974db57c6ec176b5a8b51899b3a",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/modernfix-neoforge-5.27.24%2Bmc1.21.1.jar"
+                        "size": 643128,
+                        "MD5": "d1a7b653f6f8023f75c894ef952acb39",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
                     }
                 },
                 {
@@ -3282,33 +3262,33 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:mru-1.0.31+1.21.1-neoforge:1.0.0",
-                    "name": "mru-1.0.31+1.21.1-neoforge",
+                    "id": "shadows.mods:mru-1.0.41+1.21.1-neoforge:1.0.0",
+                    "name": "mru-1.0.41+1.21.1-neoforge",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 119143,
-                        "MD5": "b0aa4f8f7cac5a7e6dc59b96e12ca2a4",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/mru-1.0.31%2B1.21.1-neoforge.jar"
+                        "size": 151764,
+                        "MD5": "000710fa7a0674ee6b37b2b355d97489",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/mru-1.0.41%2B1.21.1-neoforge.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:mythsandlegends:1.0.5",
-                    "name": "mythsandlegends-1.0.5",
+                    "id": "shadows.mods:mythsandlegends:1.1.0",
+                    "name": "mythsandlegends-1.1.0",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 28647225,
-                        "MD5": "71710ed874024d4290183df37965ceae",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/mythsandlegends-1.0.5.jar"
+                        "size": 28711744,
+                        "MD5": "1101ace6f2f40a9c526df7cba406e792",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/mythsandlegends-1.1.0.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:nenus_pop_plushies-2.9.0-neoforge:1.21.1",
-                    "name": "nenus_pop_plushies-2.9.0-neoforge-1.21.1",
+                    "id": "shadows.mods:nenus_pop_plushies-2.12.0-neoforge:1.21.1",
+                    "name": "nenus_pop_plushies-2.12.0-neoforge-1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 3010291,
-                        "MD5": "27005e9b11cc62470f0fb025d8a5a2bc",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/nenus_pop_plushies-2.9.0-neoforge-1.21.1.jar"
+                        "size": 3646213,
+                        "MD5": "08b1e27aab9591d78bf707fd14ffd4a4",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/nenus_pop_plushies-2.12.0-neoforge-1.21.1.jar"
                     }
                 },
                 {
@@ -3332,13 +3312,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:owo-lib-neoforge-0.12.15.5-beta.1+1.21:1.0.0",
-                    "name": "owo-lib-neoforge-0.12.15.5-beta.1+1.21",
+                    "id": "shadows.mods:owo-lib-neoforge-0.12.15.6-beta.1+1.21:1.0.0",
+                    "name": "owo-lib-neoforge-0.12.15.6-beta.1+1.21",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1221583,
-                        "MD5": "4c8323c3d0493f7e82a2287e5ca9df7f",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/owo-lib-neoforge-0.12.15.5-beta.1%2B1.21.jar"
+                        "size": 1223197,
+                        "MD5": "7f32dc03afe6f49fe8e08c99c3050d9d",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar"
                     }
                 },
                 {
@@ -3432,6 +3412,16 @@
                     }
                 },
                 {
+                    "id": "shadows.mods:puzzleslib-v21.1.66-mc1.21.1+neoforge:1.0.0",
+                    "name": "puzzleslib-v21.1.66-mc1.21.1+neoforge",
+                    "type": "ForgeMod",
+                    "artifact": {
+                        "size": 1451120,
+                        "MD5": "0285f0a5f92265c50e41d08207166c77",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar"
+                    }
+                },
+                {
                     "id": "shadows.mods:recipeessentials-1.21.1:4.7",
                     "name": "recipeessentials-1.21.1-4.7",
                     "type": "ForgeMod",
@@ -3502,23 +3492,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:rice_delight:2.0.0",
-                    "name": "rice_delight-2.0.0",
+                    "id": "shadows.mods:rightclickharvest-neoforge-4.7.2:1.21.1",
+                    "name": "rightclickharvest-neoforge-4.7.2-1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 117103,
-                        "MD5": "49dedea8b9234dfea0ab32ee77827852",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/rice_delight-2.0.0.jar"
-                    }
-                },
-                {
-                    "id": "shadows.mods:rightclickharvest-neoforge:4.6.1+1.21.1",
-                    "name": "rightclickharvest-neoforge-4.6.1+1.21.1",
-                    "type": "ForgeMod",
-                    "artifact": {
-                        "size": 287634,
-                        "MD5": "b1188249c44aed7f666ff89ab591e9a4",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/rightclickharvest-neoforge-4.6.1%2B1.21.1.jar"
+                        "size": 288106,
+                        "MD5": "d88b69822b60b6683fed6ad04b0971b7",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/rightclickharvest-neoforge-4.7.2-1.21.1.jar"
                     }
                 },
                 {
@@ -3552,13 +3532,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:scholar-neoforge-1.21.1:1.2.6",
-                    "name": "scholar-neoforge-1.21.1-1.2.6",
+                    "id": "shadows.mods:scholar-neoforge-1.21.1:1.2.11",
+                    "name": "scholar-neoforge-1.21.1-1.2.11",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 929316,
-                        "MD5": "3dbd3c310cd24eddb4e4be8f694bddbd",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/scholar-neoforge-1.21.1-1.2.6.jar"
+                        "size": 927710,
+                        "MD5": "49dd97e87273de7b00eed71aca7f0fc8",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/scholar-neoforge-1.21.1-1.2.11.jar"
                     }
                 },
                 {
@@ -3582,23 +3562,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:smsn-neoforge-1.4.3:1.21.1",
-                    "name": "smsn-neoforge-1.4.3-1.21.1",
+                    "id": "shadows.mods:smsn-neoforge-1.4.5:1.21.1",
+                    "name": "smsn-neoforge-1.4.5-1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 116160,
-                        "MD5": "d68f3399cdaefb83800189240ef9a17c",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/smsn-neoforge-1.4.3-1.21.1.jar"
+                        "size": 118569,
+                        "MD5": "daff69f3daaee5cdd0c4c531242ee86b",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/smsn-neoforge-1.4.5-1.21.1.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:sodium-extra-neoforge:0.9.3+mc1.21.1",
-                    "name": "sodium-extra-neoforge-0.9.3+mc1.21.1",
+                    "id": "shadows.mods:sodium-extra-neoforge:0.9.5+mc1.21.1",
+                    "name": "sodium-extra-neoforge-0.9.5+mc1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 465013,
-                        "MD5": "48540138881ebc454ef3a07c1bd4c250",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/sodium-extra-neoforge-0.9.3%2Bmc1.21.1.jar"
+                        "size": 483373,
+                        "MD5": "234f34e7c863e4e95ef802910ae0d055",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar"
                     }
                 },
                 {
@@ -3672,23 +3652,23 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:structure_layout_optimizer-neoforge:1.0.12",
-                    "name": "structure_layout_optimizer-neoforge-1.0.12",
+                    "id": "shadows.mods:structure_layout_optimizer-neoforge:1.0.14",
+                    "name": "structure_layout_optimizer-neoforge-1.0.14",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 61777,
-                        "MD5": "b0ad6a0fd2ad8f04f5634edcaadf5421",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/structure_layout_optimizer-neoforge-1.0.12.jar"
+                        "size": 94978,
+                        "MD5": "068a38bdb63fa952ea84069a7f03acd5",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/structure_layout_optimizer-neoforge-1.0.14.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:structureessentials-1.21.1:5.0",
-                    "name": "structureessentials-1.21.1-5.0",
+                    "id": "shadows.mods:structureessentials-1.21.1:5.2",
+                    "name": "structureessentials-1.21.1-5.2",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 60833,
-                        "MD5": "c6ab08c1607e6b1eba091455a499f581",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/structureessentials-1.21.1-5.0.jar"
+                        "size": 62568,
+                        "MD5": "9f0bbdf8c369aedb4d02158864637a36",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/structureessentials-1.21.1-5.2.jar"
                     }
                 },
                 {
@@ -3772,13 +3752,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:taglocalizations-1.0.6-universal:1.21.1",
-                    "name": "taglocalizations-1.0.6-universal-1.21.1",
+                    "id": "shadows.mods:taglocalizations-1.2.0-universal:1.21.1",
+                    "name": "taglocalizations-1.2.0-universal-1.21.1",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 83665,
-                        "MD5": "e7eacc7cbccf5ca2f077fdf409f4bbdc",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/taglocalizations-1.0.6-universal-1.21.1.jar"
+                        "size": 144331,
+                        "MD5": "41899cccd5d48f7ebdb6adaf0c9fbb40",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/taglocalizations-1.2.0-universal-1.21.1.jar"
                     }
                 },
                 {
@@ -3932,13 +3912,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:waystones-neoforge-1.21.1:21.1.45",
-                    "name": "waystones-neoforge-1.21.1-21.1.45",
+                    "id": "shadows.mods:waystones-neoforge-1.21.1:21.1.48",
+                    "name": "waystones-neoforge-1.21.1-21.1.48",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1219809,
-                        "MD5": "c714e17142529e26e960f6760aa17c6f",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/waystones-neoforge-1.21.1-21.1.45.jar"
+                        "size": 1254655,
+                        "MD5": "e6270c6159c41f1d1c17d19c380b6f94",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/waystones-neoforge-1.21.1-21.1.48.jar"
                     }
                 },
                 {
@@ -3982,13 +3962,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:xcombat-2.6.1-neoforge-1.21.1-obf:1.0.0",
-                    "name": "xcombat-2.6.1-neoforge-1.21.1-obf",
+                    "id": "shadows.mods:xcombat-2.8.4-neoforge-1.21.1-obf:1.0.0",
+                    "name": "xcombat-2.8.4-neoforge-1.21.1-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 2797248,
-                        "MD5": "a10d99eec0f7504ad251c4831d1d35b6",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xcombat-2.6.1-neoforge-1.21.1-obf.jar"
+                        "size": 3895829,
+                        "MD5": "7ebf398255cfd0da4839c1b13f518fb5",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xcombat-2.8.4-neoforge-1.21.1-obf.jar"
                     }
                 },
                 {
@@ -4012,13 +3992,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:xenthor_tweaks-1.94.0-obf:1.0.0",
-                    "name": "xenthor_tweaks-1.94.0-obf",
+                    "id": "shadows.mods:xenthor_tweaks-1.98.3-obf:1.0.0",
+                    "name": "xenthor_tweaks-1.98.3-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 3217899,
-                        "MD5": "6245d7e134afb455e89eb9bb8818b7fb",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.94.0-obf.jar"
+                        "size": 3358339,
+                        "MD5": "0dafa81e85bc9142ffbf3ad01ed1461c",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.98.3-obf.jar"
                     }
                 },
                 {
@@ -4026,8 +4006,8 @@
                     "name": "xenthor_xr-1.0.0-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 48332036,
-                        "MD5": "4028d4042a3567aa50cd831c26fe7e30",
+                        "size": 49803360,
+                        "MD5": "d03ba386d6a85214a26bd6d9ead21c05",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_xr-1.0.0-obf.jar"
                     }
                 },
@@ -4042,13 +4022,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:xenthorgames-2.2.1-obf:1.0.0",
-                    "name": "xenthorgames-2.2.1-obf",
+                    "id": "shadows.mods:xenthorgames-2.4.0-obf:1.0.0",
+                    "name": "xenthorgames-2.4.0-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 1702458,
-                        "MD5": "0012c655a8d798e98315555db996181a",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorgames-2.2.1-obf.jar"
+                        "size": 2059143,
+                        "MD5": "65d78ca884abeeb3190e9f767a67256d",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorgames-2.4.0-obf.jar"
                     }
                 },
                 {
@@ -4056,29 +4036,29 @@
                     "name": "xenthormod-1.21.1-3.4-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 33210813,
-                        "MD5": "7653a83f35d175afaf09e1d56a9b9771",
+                        "size": 37579594,
+                        "MD5": "43b02d15620843a334a4d5d020a27b20",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthormod-1.21.1-3.4-obf.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:xenthorphone-0.11.2-obf:1.0.0",
-                    "name": "xenthorphone-0.11.2-obf",
+                    "id": "shadows.mods:xenthorphone-0.11.4-obf:1.0.0",
+                    "name": "xenthorphone-0.11.4-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 17144781,
-                        "MD5": "d86d1fd3b7ecfac9827353608411e681",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorphone-0.11.2-obf.jar"
+                        "size": 17184764,
+                        "MD5": "ff8935e0fc2e5e8aaf071d3bfd2b9822",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorphone-0.11.4-obf.jar"
                     }
                 },
                 {
-                    "id": "shadows.mods:xercapaint-1.21.1:1.3.0",
-                    "name": "xercapaint-1.21.1-1.3.0",
+                    "id": "shadows.mods:xercapaint-1.21.1:1.4.0",
+                    "name": "xercapaint-1.21.1-1.4.0",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 457036,
-                        "MD5": "384271f93b5ab0c289617d2773ca7e83",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xercapaint-1.21.1-1.3.0.jar"
+                        "size": 489785,
+                        "MD5": "e82ecd104f3acb238873612eea6e77f8",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xercapaint-1.21.1-1.4.0.jar"
                     }
                 },
                 {
@@ -4099,6 +4079,16 @@
                         "size": 1118651,
                         "MD5": "c346120062c3364a0d215c228354030e",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar"
+                    }
+                },
+                {
+                    "id": "shadows.mods:zoltraak_cinematic-neoforge-1.21.1:2.0.1",
+                    "name": "zoltraak_cinematic-neoforge-1.21.1-2.0.1",
+                    "type": "ForgeMod",
+                    "artifact": {
+                        "size": 4927527,
+                        "MD5": "88f6311c0d44e18ca2531ca6705f26aa",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/zoltraak_cinematic-neoforge-1.21.1-2.0.1.jar"
                     }
                 },
                 {
@@ -4340,8 +4330,8 @@
                     "name": "config.zip",
                     "type": "File",
                     "artifact": {
-                        "size": 1216322,
-                        "MD5": "594d2b055b55c8d9be78af43fb6398cb",
+                        "size": 1276217,
+                        "MD5": "65f9f3e4e8fc22d70a9526d8ba19cd22",
                         "path": ".pacotes/config.zip",
                         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/config.zip"
                     }
