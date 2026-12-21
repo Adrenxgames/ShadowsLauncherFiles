@@ -4102,17 +4102,17 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge:1.0.0",
-                    "name": "DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge",
+                    "id": "shadows.mods:DistantHorizons-3.4.1-1.21.1-fabric-neoforge:1.0.0",
+                    "name": "DistantHorizons-3.4.1-1.21.1-fabric-neoforge",
                     "type": "ForgeMod",
                     "required": {
                         "value": false,
                         "def": false
                     },
                     "artifact": {
-                        "size": 30207268,
-                        "MD5": "8925d0f3c3be448e895dcab6a64de0e6",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar"
+                        "size": 30175105,
+                        "MD5": "1174ff6544d997ca7c1c14b40f44815b",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar"
                     }
                 },
                 {

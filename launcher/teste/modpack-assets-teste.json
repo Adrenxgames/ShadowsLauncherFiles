@@ -2402,10 +2402,10 @@
     },
     "DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar": {
         "nomeNoRelease": "DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
         "tamanho": 30207268,
         "md5": "8925d0f3c3be448e895dcab6a64de0e6",
-        "release": "modpack"
+        "release": "modpack-teste"
     },
     "BSL_v10.1.1.zip": {
         "nomeNoRelease": "BSL_v10.1.1.zip",
