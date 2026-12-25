@@ -1913,11 +1913,11 @@
         "tamanho": 4323165,
         "md5": "2401113a63ce46f923679fe35d6e0d4f"
     },
-    "tacz-valorant-neoforge-1.21.1-0.4.0.jar": {
-        "nomeNoRelease": "tacz-valorant-neoforge-1.21.1-0.4.0.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/tacz-valorant-neoforge-1.21.1-0.4.0.jar",
-        "tamanho": 39140384,
-        "md5": "90180dc2f82a729b490759d2b5db19b8"
+    "tacz-valorant-neoforge-1.21.1-0.5.0.jar": {
+        "nomeNoRelease": "tacz-valorant-neoforge-1.21.1-0.5.0.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/tacz-valorant-neoforge-1.21.1-0.5.0.jar",
+        "tamanho": 39146995,
+        "md5": "3dc00ac84e57df5bc6289a778e5754ce"
     },
     "taglocalizations-1.2.0-universal-1.21.1.jar": {
         "nomeNoRelease": "taglocalizations-1.2.0-universal-1.21.1.jar",
@@ -2045,17 +2045,17 @@
         "tamanho": 12616597,
         "md5": "b84921644d2482540284f6809eb7111e"
     },
-    "xcombat-2.8.6-neoforge-1.21.1-obf.jar": {
-        "nomeNoRelease": "xcombat-2.8.6-neoforge-1.21.1-obf.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xcombat-2.8.6-neoforge-1.21.1-obf.jar",
-        "tamanho": 3895770,
-        "md5": "4c2c9c9bbf2c9065d58fe5d0781c1b2e"
+    "xcombat-2.8.12-neoforge-1.21.1-obf.jar": {
+        "nomeNoRelease": "xcombat-2.8.12-neoforge-1.21.1-obf.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xcombat-2.8.12-neoforge-1.21.1-obf.jar",
+        "tamanho": 3926627,
+        "md5": "529951eeea05c66c17ff5a133aef82c6"
     },
-    "xenthor_otimizacao-2.0.0.jar": {
-        "nomeNoRelease": "xenthor_otimizacao-2.0.0.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_otimizacao-2.0.0.jar",
-        "tamanho": 2282932,
-        "md5": "1880060c124eddb72657da12ad3c89e9"
+    "xenthor_otimizacao-2.1.0.jar": {
+        "nomeNoRelease": "xenthor_otimizacao-2.1.0.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_otimizacao-2.1.0.jar",
+        "tamanho": 2312307,
+        "md5": "445e9b41b755a5c41e7b8a41dff6cbee"
     },
     "xenthor_protect-2.0-obf.jar": {
         "nomeNoRelease": "xenthor_protect-2.0-obf.jar",
@@ -2063,17 +2063,17 @@
         "tamanho": 64150,
         "md5": "4ff3adcc6ec82f256b56456cb79d8744"
     },
-    "xenthor_tweaks-1.99.4-obf.jar": {
-        "nomeNoRelease": "xenthor_tweaks-1.99.4-obf.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.99.4-obf.jar",
-        "tamanho": 3416558,
-        "md5": "74db9147d96f9a6490b6e9f24f00dffa"
+    "xenthor_tweaks-1.99.7-obf.jar": {
+        "nomeNoRelease": "xenthor_tweaks-1.99.7-obf.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.99.7-obf.jar",
+        "tamanho": 3434570,
+        "md5": "15a408afa47ee171f298fa1cc3ae4a98"
     },
     "xenthor_xr-1.0.0-obf.jar": {
         "nomeNoRelease": "xenthor_xr-1.0.0-obf.jar",
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_xr-1.0.0-obf.jar",
-        "tamanho": 49844352,
-        "md5": "6886a86eb938b69a937e78217463bd5b"
+        "tamanho": 58737580,
+        "md5": "ca481cc1600144801256a00b32536cbc"
     },
     "xenthorcontrol-3.4.0-1.21.1-obf.jar": {
         "nomeNoRelease": "xenthorcontrol-3.4.0-1.21.1-obf.jar",
@@ -2081,17 +2081,17 @@
         "tamanho": 132694,
         "md5": "87e4fc43cef6cb1d9541ecb0e4bc8edb"
     },
-    "xenthorgames-2.4.0-obf.jar": {
-        "nomeNoRelease": "xenthorgames-2.4.0-obf.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorgames-2.4.0-obf.jar",
-        "tamanho": 2059143,
-        "md5": "65d78ca884abeeb3190e9f767a67256d"
+    "xenthorgames-2.4.1-obf.jar": {
+        "nomeNoRelease": "xenthorgames-2.4.1-obf.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorgames-2.4.1-obf.jar",
+        "tamanho": 2060928,
+        "md5": "ec53c22ff77243db8675a13aa4a10ce3"
     },
     "xenthormod-1.21.1-3.4-obf.jar": {
         "nomeNoRelease": "xenthormod-1.21.1-3.4-obf.jar",
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthormod-1.21.1-3.4-obf.jar",
-        "tamanho": 37620296,
-        "md5": "d00a2b6555730e57d6e7f456bd440912"
+        "tamanho": 39852210,
+        "md5": "cc2253354d43e27ee3c556578149dd4f"
     },
     "xenthorphone-0.11.5-obf.jar": {
         "nomeNoRelease": "xenthorphone-0.11.5-obf.jar",
@@ -2252,8 +2252,8 @@
     "config.zip": {
         "nomeNoRelease": "config.zip",
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/config.zip",
-        "tamanho": 1281327,
-        "md5": "651d29e986756d72aada795b00f2a0fb"
+        "tamanho": 1440819,
+        "md5": "aa5b80c3246b80ba0891f220568a41ff"
     },
     "opcoes.zip": {
         "nomeNoRelease": "opcoes.zip",
