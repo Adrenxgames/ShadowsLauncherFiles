@@ -3748,7 +3748,7 @@
                     "artifact": {
                         "size": 39146995,
                         "MD5": "3dc00ac84e57df5bc6289a778e5754ce",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/tacz-valorant-neoforge-1.21.1-0.5.0.jar"
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/tacz-valorant-neoforge-1.21.1-0.5.0.jar"
                     }
                 },
                 {
@@ -3968,7 +3968,7 @@
                     "artifact": {
                         "size": 3926627,
                         "MD5": "529951eeea05c66c17ff5a133aef82c6",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xcombat-2.8.12-neoforge-1.21.1-obf.jar"
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xcombat-2.8.12-neoforge-1.21.1-obf.jar"
                     }
                 },
                 {
@@ -3978,7 +3978,7 @@
                     "artifact": {
                         "size": 2312307,
                         "MD5": "445e9b41b755a5c41e7b8a41dff6cbee",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xenthor_otimizacao-2.1.0.jar"
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_otimizacao-2.1.0.jar"
                     }
                 },
                 {
@@ -3998,7 +3998,7 @@
                     "artifact": {
                         "size": 3434570,
                         "MD5": "15a408afa47ee171f298fa1cc3ae4a98",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xenthor_tweaks-1.99.7-obf.jar"
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_tweaks-1.99.7-obf.jar"
                     }
                 },
                 {
@@ -4008,7 +4008,7 @@
                     "artifact": {
                         "size": 58737580,
                         "MD5": "ca481cc1600144801256a00b32536cbc",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xenthor_xr-1.0.0-obf.jar"
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_xr-1.0.0-obf.jar"
                     }
                 },
                 {
@@ -4028,7 +4028,7 @@
                     "artifact": {
                         "size": 2060928,
                         "MD5": "ec53c22ff77243db8675a13aa4a10ce3",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xenthorgames-2.4.1-obf.jar"
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthorgames-2.4.1-obf.jar"
                     }
                 },
                 {
@@ -4036,9 +4036,9 @@
                     "name": "xenthormod-1.21.1-3.4-obf",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 39840590,
-                        "MD5": "89dc87fbfb3ff55ebf27bb73dcb94521",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xenthormod-1.21.1-3.4-obf.jar"
+                        "size": 39852210,
+                        "MD5": "cc2253354d43e27ee3c556578149dd4f",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthormod-1.21.1-3.4-obf.jar"
                     }
                 },
                 {
@@ -4330,10 +4330,10 @@
                     "name": "config.zip",
                     "type": "File",
                     "artifact": {
-                        "size": 1440967,
-                        "MD5": "d94055cac62b32612c729adb4a30f93b",
+                        "size": 1440819,
+                        "MD5": "aa5b80c3246b80ba0891f220568a41ff",
                         "path": ".pacotes/config.zip",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/config.zip"
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/config.zip"
                     }
                 },
                 {
@@ -4374,6 +4374,6 @@
     ],
     "canalTeste": {
         "_comentario": "Manifest do MODPACK DE TESTE. So o launcher com o codigo certo le este arquivo; gerado por npm run publicar:teste. Ver app/assets/js/canalteste.js.",
-        "geradoEm": "2026-12-25T07:41:36.049Z"
+        "geradoEm": "2026-12-25T09:33:18.674Z"
     }
 }
