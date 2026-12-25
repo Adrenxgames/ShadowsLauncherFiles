@@ -2379,13 +2379,6 @@
         "md5": "b84921644d2482540284f6809eb7111e",
         "release": "modpack"
     },
-    "xenthor_otimizacao-2.0.0.jar": {
-        "nomeNoRelease": "xenthor_otimizacao-2.0.0.jar",
-        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_otimizacao-2.0.0.jar",
-        "tamanho": 2282932,
-        "md5": "1880060c124eddb72657da12ad3c89e9",
-        "release": "modpack"
-    },
     "xenthor_protect-2.0-obf.jar": {
         "nomeNoRelease": "xenthor_protect-2.0-obf.jar",
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_protect-2.0-obf.jar",
@@ -2615,6 +2608,13 @@
         "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xcombat-2.8.12-neoforge-1.21.1-obf.jar",
         "tamanho": 3926627,
         "md5": "529951eeea05c66c17ff5a133aef82c6",
+        "release": "modpack-teste"
+    },
+    "xenthor_otimizacao-2.1.0.jar": {
+        "nomeNoRelease": "xenthor_otimizacao-2.1.0.jar",
+        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xenthor_otimizacao-2.1.0.jar",
+        "tamanho": 2312307,
+        "md5": "445e9b41b755a5c41e7b8a41dff6cbee",
         "release": "modpack-teste"
     },
     "xenthor_tweaks-1.99.7-obf.jar": {

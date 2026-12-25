@@ -3972,13 +3972,13 @@
                     }
                 },
                 {
-                    "id": "shadows.mods:xenthor_otimizacao:2.0.0",
-                    "name": "xenthor_otimizacao-2.0.0",
+                    "id": "shadows.mods:xenthor_otimizacao:2.1.0",
+                    "name": "xenthor_otimizacao-2.1.0",
                     "type": "ForgeMod",
                     "artifact": {
-                        "size": 2282932,
-                        "MD5": "1880060c124eddb72657da12ad3c89e9",
-                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack/xenthor_otimizacao-2.0.0.jar"
+                        "size": 2312307,
+                        "MD5": "445e9b41b755a5c41e7b8a41dff6cbee",
+                        "url": "https://github.com/Adrenxgames/ShadowsLauncherFiles/releases/download/modpack-teste/xenthor_otimizacao-2.1.0.jar"
                     }
                 },
                 {
@@ -4374,6 +4374,6 @@
     ],
     "canalTeste": {
         "_comentario": "Manifest do MODPACK DE TESTE. So o launcher com o codigo certo le este arquivo; gerado por npm run publicar:teste. Ver app/assets/js/canalteste.js.",
-        "geradoEm": "2026-12-24T23:48:57.424Z"
+        "geradoEm": "2026-12-25T07:41:36.049Z"
     }
 }
